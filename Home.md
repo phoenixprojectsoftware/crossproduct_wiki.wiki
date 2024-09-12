@@ -1,0 +1,1 @@
+# Welcome to the *Half-Life: ZAMN Multiplayer* wiki
