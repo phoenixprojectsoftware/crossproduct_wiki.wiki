@@ -42,7 +42,7 @@ Players have only the Displacer Cannon.
 - Gametype: `ffa`
 
 # Domination
-Two teams must capture and hold out all the Control Points in a map.
+Two teams must capture and hold all the Control Points in a map.
 - CFG name: `dom`
 - Gametype: `dom`
 
