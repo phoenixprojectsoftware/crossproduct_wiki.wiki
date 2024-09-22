@@ -34,6 +34,17 @@ Arena, but players have only the Crowbar weapon.
 # creaTive Deathmatch
 The original gamemode from 2019 and also the default. Players start with the MP5 and 75% health.
 - CFG name: `classic` and `classic2` (Season 5)
+- Gametype: `ffa`
+
+# Displacement
+Players have only the Displacer Cannon.
+- CFG name: `displace`
+- Gametype: `ffa`
+
+# Domination
+Two teams must capture and hold out all the Control Points in a map.
+- CFG name: `dom`
+- Gametype: `dom`
 
 # Halo
 Mimics the gameplay of *Halo* with decreased gravity. Players start with the 9mm handgun and assault rifle. The damage on the handgun is massively increased to mimic the overpowered magnum in *Halo.*
@@ -82,7 +93,7 @@ Players have only the sniper rifle.
 
 # SWAT (Special Weapons And Tactics)
 Mimics the iconic competitive SWAT gamemode from *Halo.* The speed is lowered, and shield regeneration is forced off.
-- CFG name: `swat` and `swat` (Team SWAT)
+- CFG name: `swat` and `tswat` (Team SWAT)
 - Gametype: `ffa`
 
 # Team Deathmatch
