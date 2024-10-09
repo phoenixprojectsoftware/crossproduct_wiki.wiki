@@ -2,6 +2,8 @@
 
 By using this system, developers and casual tinkers can create gamemodes alike without heaving to modify the actual C++ code of the game. In order to use special rules and mechanics that can't be defined by console commands, some gamemodes have their own **gametype,** which are defined within the code of the game and can't be changed by players.
 
+**TIP:** Gamemodes ending with a two are Season 5 versions, which lack the **Opposing Force** content.
+
 # Arcade
 Players start with all weapons, max ammo and armour. When a player kills another, their ammo, health and armour are immediately refilled to max.
 - CFG name: `arcade`, `arcade2` (Season 5) and `tarcade` (Team Arcade)
