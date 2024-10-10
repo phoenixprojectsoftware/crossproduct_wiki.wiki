@@ -7,5 +7,26 @@ It is a modification of *Adrenaline Gamer,* a *Half-Life* mod which released cir
 ## Gametypes
 ## Countdown
 ## Music Playback System
+Aura's Music system runs under two methods; gamemode music and map music. There are certain gamemodes which do and do not have their own soundtrack. The behaviour of the `target_cdaudio` entity changes depending on the gamemode.
+```cpp
+		if (ARENA != AgGametype() && CTF != AgGametype() && LMS != AgGametype())
+		{
+			if (iTrack == -1)
+			{
+				CLIENT_COMMAND(pClient, "cd stop\n");
+			}
+			else
+			{
+				char string[64];
+
+				sprintf(string, "cd play %3d\n", iTrack);
+				CLIENT_COMMAND(pClient, string);
+			}
+		}
+		else
+		{
+			ClientPrint(&pClient->v, HUD_PRINTCONSOLE, "Map music unavailable in this gamemode\n");
+		}
+```
 ## Controller vibration
 ## Viewmodel bob & viewpunch backported from Source 2013
