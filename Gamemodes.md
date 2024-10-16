@@ -2,7 +2,7 @@
 
 By using this system, developers and casual tinkers can create gamemodes alike without heaving to modify the actual C++ code of the game. In order to use special rules and mechanics that can't be defined by console commands, some gamemodes have their own **gametype,** which are defined within the code of the game and can't be changed by players.
 
-**TIP:** Gamemodes ending with a two are Season 5 versions, which lack the **Opposing Force** content.
+**TIP:** Gamemodes ending with a two (except CTF) are Season 5 versions, which lack the **Half-Life: Opposing Force** content.
 
 # Arcade
 Players start with all weapons, max ammo and armour. When a player kills another, their ammo, health and armour are immediately refilled to max.
@@ -16,27 +16,32 @@ In Arena, all players in the server take turn in 1v1 matches against each other 
 
 # Barnacles
 Players have only the Barnacle Grapple weapon.
-- CFG name: `barnacle` and `tbarnacle` (Team Barnacles)
-- Gametype: `ffa`
+- CFG name: `barnacle`, `tbarnacle` (Team Barnacles) and `superbarnacle` (Instagib variant)
+- Gametype: `arcade`
 
 # Boobies
 Players have only "booby-trap" weapons: satchels, displacers, grenades, and tripmines.
 - CFG name: `boobies`
 - Gametype: `arcade`
 
-# Capture the Flag
-- CFG name: `ctf`
-- Gametype: `ctf`
-
 # Crowbar Arena
 Arena, but players have only the Crowbar weapon.
-- CFG name: `cbar` and `tcbar`(Team Crowbar Arena)
+- CFG name: `cbar` and `tcbar` (Team Crowbar Arena)
 - Gametype: `arena`
+
+# Chill
+Hangout, talk and explore. All weapons are banned in this gamemode.
+- CFG name: `chill`
+- Gametype: `ffa`
 
 # creaTive Deathmatch
 The original gamemode from 2019 and also the default. Players start with the MP5 and 75% health.
-- CFG name: `classic` and `classic2` (Season 5)
+- CFG name: `creative` and `creative2` (Season 5)
 - Gametype: `ffa`
+
+# Capture the Flag
+- CFG name: `ctf` and `ctf2` (Round-based variant)
+- Gametype: `ctf`
 
 # Displacement
 Players have only the Displacer Cannon.
@@ -47,6 +52,10 @@ Players have only the Displacer Cannon.
 Two teams must capture and hold all the Control Points in a map.
 - CFG name: `dom`
 - Gametype: `dom`
+
+# Free-for-all
+- CFG name: `ffa` and `ffa2` (Season 5)
+- Gametype: `ffa`
 
 # Halo
 Mimics the gameplay of *Halo* with decreased gravity. Players start with the 9mm handgun and assault rifle. The damage on the handgun is massively increased to mimic the overpowered magnum in *Halo.*
