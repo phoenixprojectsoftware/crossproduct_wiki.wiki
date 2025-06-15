@@ -1,6 +1,6 @@
-***Half-Life: Zombies Ate My Neighbours Multiplayer*** (furthermore known as *"zamnhlmp"*) is a 2020 first-person shooter multiplayer-focused game developed and published by The Phoenix Project Software for Windows and Linux. It was The Phoenix Project Software's debut multiplayer-only product. It is the "multiplayer sidekick" to and is to be officially bundled with upon release *Half-Life: Zombies Ate My Neighbours.*
+***Half-Life: Cross Product Multiplayer*** (furthermore known as *"zamnhlmp,"* formerly known as *Half-Life: Zombies Ate My Neighbours Multiplayer*) is a 2020 first-person shooter multiplayer-focused game developed and published by The Phoenix Project Software for Windows and Linux. It was The Phoenix Project Software's debut multiplayer-only product. It is the "multiplayer sidekick" to, and is to be officially bundled with upon release, *Half-Life: Cross Product.*
 
-Notable features of this game upon *Half-Life Deathmatch* include a varied set of switchable gamemodes, a large amount of maps created by The Phoenix Project Software, Valve, Gearbox and the community, extensively customizable settings such as field of view (FOV), and advanced movement features & techniques such as strafe-jumping and bunny-hopping.
+Notable features of this game upon *Half-Life Deathmatch* include a varied set of switchable gamemodes, a large amount of maps created by The Phoenix Project Software, Valve, Gearbox, and the community, extensively customizable settings such as field of view (FOV), and advanced movement features & techniques such as strafe-jumping and bunny-hopping.
 
 # Development
 ## Inception
