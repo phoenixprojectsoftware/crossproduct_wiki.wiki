@@ -26,3 +26,21 @@ In the tunnel linking the courtyard to the helipads, a room has been added with 
 In contrast to Dario Casali's original, the version of Crossfire in ZAMNHLMP has an altered secret room. Accessible in the same location and by the same method, this secret room has a ladder and an upper floor with batteries, healthkits, and a teleporter. Above the teleporter there is a message on the wall that reads "PHOENIX FOREVER".
 #### Secret vantage point
 In the corner of the secret room opposite the teleporter, players can crouch and clip through the wall. This is activated once the Scientist in the tunnel room has been killed. 
+
+## Kasino2
+**Kasino2** was a map created by DocRock as part of their **"KitKat" map series,** and was added to ZAMNHLMP in the 2.1 Update in early 2021. It is not set in any particular canon location and is the sequel to **Kasino.** Due to branding & licensing issues and a particularly high poly count causing performance issues, the map was cut from the game in the 2.9.2 Update in 2025.
+## Layout
+In contrast to its predecessor **Kasino2** takes a more closed quarters approach with fewer open areas. The map has two floors with catwalks surrounding the open area. Spawns are scattered around the map.
+### Slot machines
+A relatively open area on the ground floor surrounded by higher catwalks. 
+### Lounge
+The lounge is a bright, white area with red sofas and artwork. There is a spiral staircase leading upstairs, where there are more seats and a balcony over hanging the ground floor. Additionally there is a small outside area. 
+### Bar
+Connecting to the far end of the Lounge, the bar is a small corner area adjacent to the Slot Machines.
+### Poker room
+In between the slot machines area and the Lounge is this room containing three roulette tables. Standing on the tables and jumping push the player upwards allowing for an easy ascension to the upper level. 
+### Cafeteria
+In between the upper level of the poker room and the Lounge is a Cafeteria with seating, a till, and a menu on the wall. 
+
+## The Phoenix Project Software changes
+When **Kasino2** was in the game, changes to the map were minimal. However, in the 2.7 Update in 2022, one song was changed in the poker room from *Head Tremor* by Saplight to *Fixation* by Sabian Roberts. The looping soundtrack in the Lounge area remained as *Venge* by Saplight until a development build of 2.9.2 in early 2025 where it was changed to *Express Kasino (Remix)* by Sabian Roberts, shortly before the map was cut from the game altogether. 
