@@ -29,7 +29,7 @@ In contrast to Dario Casali's original, the version of Crossfire in ZAMNHLMP has
 #### Secret vantage point
 In the corner of the secret room opposite the teleporter, players can crouch and clip through the wall. This is activated once the Scientist in the tunnel room has been killed. 
 
-## Kasino2
+# Kasino2
 **Kasino2** was a map created by DocRock as part of their **"KitKat" map series,** and was added to ZAMNHLMP in the 2.1 Update in early 2021. It is not set in any particular canon location and is the sequel to **Kasino.** Due to branding & licensing issues and a particularly high poly count causing performance issues, the map was cut from the game in the 2.9.2 Update in 2025.
 ## Layout
 In contrast to its predecessor **Kasino2** takes a more closed quarters approach with fewer open areas. The map has two floors with catwalks surrounding the open area. Spawns are scattered around the map.
