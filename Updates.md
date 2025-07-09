@@ -47,4 +47,5 @@ Throughout its history, *Cross Product Multiplayer* has used two codebases. In 2
 
 ## Season 9, Patch I - 2.9.1 (2024)
 
+# Steam Release (2025-present)
 ## Season 9, Patch II - 2.9.2 (2025)
