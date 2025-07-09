@@ -2,6 +2,8 @@
 
 # Crossfire
 **Crossfire** is a map in ZAMNHLMP created originally by Dario Casali at Valve Software in 1999, and has been adapted and updated by The Phoenix Project Software since 2020. It is ideal for all types of matches and is set in Black Mesa, New Mexico. 
+![204271~1](https://github.com/user-attachments/assets/a40828b6-072c-4d0c-b01a-1f42611f6f83)
+
 ## Layout 
 **Crossfire** comprises of three main sections - the courtyard, helipads, and bunker. 
 ### Courtyard
