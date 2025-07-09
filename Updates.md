@@ -13,7 +13,7 @@ Throughout its history, *Cross Product Multiplayer* has used two codebases. In 2
 
 ## 1.4
 
-# Rebrand, Aura and the *Seasonal Scheme* (2021-)
+# Rebrand (2021)
 ## Season 1 - 2.0 (2021)
 
 ## Season 2 - 2.1 (2021)
@@ -26,6 +26,7 @@ Throughout its history, *Cross Product Multiplayer* has used two codebases. In 2
 
 ## Season 5, Patch I - 2.5.1 (2021)
 
+# Aura and the Seasonal Scheme (2021-present)
 ## Season 6: HECU - 2.6 (2021)
 
 ## Season 7: Black Ops - 2.7 (2022)
