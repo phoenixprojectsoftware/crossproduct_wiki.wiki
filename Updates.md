@@ -352,14 +352,302 @@ Season 8 arrived on December 22, 2023 as a significant content update tied close
 - Huge thanks to **@SamVanheer** and **@SlaveMaster** on GitHub for their contributions to this release.
 
 ## Season 8, Patch I - 2.8.1 (2023)
+A small post-release patch released on December 28, 2023 addressing Linux compatibility and map polish following the Season 8 update.
 
-## Season 8, Patch II - 2.8.2 (2023)
+### **Fixes & Changes**
+- Updated the **User Manual**.
+- Fixed the **Displacer** not existing on the **Linux version**.
+- Fixed **incorrect textures** and **missing lighting** on **Boot Camp**.
+
+## Season 8, Patch II - 2.8.2 (2024)
+A minor fix released on August 30, 2024 addressing map issues introduced during Season 8.
+
+### **Fixes**
+- Fixed the **Disposal** map being incorrect.
 
 ## Season 8, Patch III - 2.8.3 (2024)
+A compatibility update released the day after the official *Half-Life* patch on October 2, 2024.
+
+### **Fixes**
+- Fixed the **in-game watermark** and **timer** appearing too small after the recent *Half-Life* update.
 
 ## Season 9: White Sands - 2.9 (2024)
+**Season 9: White Sands (2.9),** named as a nod to *Mac OS Snow Leopard,* focused heavily on polish, performance, and quality-of-life improvements. While packed with features, its core intent was to refine and stabilise the game following previous major content updates. It was released on November 15, 2024.
+
+---
+
+### **Additions**
+- **New maps:**
+  - *Doublefort* (originally by Underground)
+  - *Bounfire* (by TheSpacePirate) [© CC-BY-NC 2022]
+  - *Deathmatch Classic Map Pack*: *Ascension*, *Hierarchy*, *Labyrinth*
+  - *Team Fortress Classic Map Pack*: *2fort*, *CZ2*, *Dustbowl*
+
+- **New gamemodes:**
+  - *One in the Chamber*
+  - *Snipers* (plus team variant)
+  - *Rockets*
+  - *Team SWAT*
+  - *Wild West* (357s only)
+  - *Chill*
+  - *Capture the Flag Rounds*
+  - *Super Barnacle*
+  - [EXPERIMENTAL] *Firefight* (Crossfire & Subtransit support)
+
+- **New features:**
+  - Animated main menu logo
+  - Name tags over players
+  - Shield low/depleted sound effects
+  - New Displacer vent-slide and blue tunnel ammo area in Crossfire
+  - Auto gamemode option: `sv_aura_gamemode_auto`
+  - *Adrian* and *Santa* (by Valve’s Steve Theodore) playermodels
+  - Airstrike music in Crossfire
+  - Adaptive music: `cl_music_enabled`
+  - Controls for Theatre Mode and demo recording in the pause menu
+  - Controller vibration support
+  - HUD inventory plays sounds regardless of input method
+  - HUD watermarks can be disabled (`hud_watermark`)
+  - Viewmodel now retracts near walls and includes a falling effect
+  - Viewmodel lag improved
+  - Crowbar idle animations restored
+  - Primary shotgun player animation added
+  - Support for banning Opposing Force ammo entities
+  - AI nodes added to Crossfire
+
+- **New supported gamemodes on existing maps:**
+  - **Capture the Flag:** Crossfire (+ variants), Doublecross, Doublefort, Kasino
+  - **Domination:** Base, Boot Camp, Bounfire, Doublecross, Doublefort, Dyce, Kasino, Kasino2, Outpost, Park, Snark Pit, StalkX, Subtransit, Walk
+
+- **Alternate map versions without gimmicks:** Corssfire, Subtarnsit, Walk, Works
+
+- **Team Fortress Classic content:**
+  - **Maps:** 2fort, CZ2, Dustbowl
+  - **Playermodels:** Civilian, Demoman, Engineer, HWGuy, Medic, Pyro, Scout, Sniper, Soldier, Spy
+
+---
+
+### **Changes & Fixes**
+- Overhauled Guardian
+- Optimised train track and tunnel height in Subtransit to prevent unfair deaths
+- Revamped lighting on Bounce, Datacore, and Subtransit (now supports grate shots and accurate ambience)
+- Overhauled gamemode list in the Command Menu
+- Enhanced HUD: centered health/armor, resized properly, unified sprite style (thanks @SamVanheer)
+- Crowbar now misses with randomized pitch
+- New spawn loadout for CTF & Domination: MP5, Shotgun, Crossbow, Sniper Rifle
+- Fixed Outpost enforcing wrong teamlist
+- Rebalanced Gluon Gun (ammo: 5 → 2 uranium cells; new pitch)
+- Improved grenade physics and crowbar net prediction
+- Restored autoaim toggle (`sv_allow_autoaim`)
+- Fixed rocket behaviour in `CONTENTS_SKY`
+- Suit flatline disabled in Instagib-based modes
+- New colour scheme and extended music in Kasino
+- Updated Discord Rich Presence thumbnails
+- Fixed upside-down logo in taskbar/window
+- Location callout now includes health/suit status
+- Mapcycle input simplified (no need for full path)
+- Accurate menu “panel closed” sound
+- Enhanced spawn sound effect
+- HUD kill icons now scale with resolution
+- Fixed shotguns not being banned properly
+- Fixed Mall crash bug
+- Fixed weapon reload bugs (e.g. M249)
+- Nametag bugs fixed
+- Cleaned up invalid maps and mapcycle defaults
+
+#### **Half-Life 25th Anniversary Hotfixes**
+- .357 damage: 40 → 50
+- Hivehand reload speed increased (0.5s → 0.3s)
+- All HUD elements correctly sized
+- Integrated updated resources from Half-Life Unified SDK (special thanks: @SamVanheer, @JoelTroch)
+
+---
+
+### **Removals**
+- Removed:
+  - `cl_viewmodel_fov` command
+  - Viewpunch toggles for: MP5, Hivehand, Displacer, Shock Rifle, M249, Gauss
+  - CTF_Crossfire map (support dropped)
+  - Outdated Boot_Camp CTF file
+  - Snark_Pit2 map
+  - `cl_hud_lag_enabled` (now tied to `cl_viewmodel_lag_enabled`)
+  - Reverb from Datacore
+
+---
+
+### **Special Thanks**
+This update wouldn't have been possible without contributions from:
+
+- **@SamVanheer** (Half-Life Unified SDK)
+- **@JoelTroch** (Half-Life Updated SDK commits)
+- …and various members of the **TWHL Discord**
 
 ## Season 9, Patch I - 2.9.1 (2024)
+A festive patch bringing holiday-themed content, balance tweaks, polish, and several quality-of-life improvements—alongside improvements to maps and mechanics related to the new shield system. Released December 13, 2024.
+
+---
+
+### **Additions**
+- `hud_watermark` setting now available in **Advanced Options**
+- **Low ammo warning system**: count flashes red & alert sound plays when ammo is low
+- **New shield recharge damage sound**
+- **Snow** texture material type added (prefix `N` in `materials.txt`)
+- **Skyboxes added** from:
+  - *Counter-Strike 1.6*
+  - *DirectX SDK*
+  - *HDSunset*
+- **Holiday maps:**
+  - `Penguin_Pit` – winter version of *Snark_Pit*
+  - `Snowfire` – winter version of *Crossfire*
+- **New typeface** in menus
+- **New Human Grunt reload and kick sounds**
+- Crosshairs now added to:
+  - Crowbar
+  - Pipe Wrench
+  - Knife
+
+---
+
+### **Changes & Fixes**
+- Fixed **shield regenerating** while dead or spectating
+- Fixed **MP5 and Tau Cannon** fire rates not being predicted client-side
+- Fixed **large watermark text** on lower resolutions
+- Fixed **broken link** in Instruction Manual
+- **Penguin viewmodel** now uses HEV arms
+- Fixed **penguin deploy angle** (faces away from player now)
+- Fixed **CTF flag stolen** lines being cut off
+- Fixed **out-of-bounds access** in *City*
+- Improved **out-of-bounds protection** in *Crossfire*
+- Updated *Corssfire* & *Crossfire_Day* to match latest *Crossfire* version
+- Overhauled **lighting** on *Snark_Pit*
+- Fixed **incorrect textures** in *Crossfire*
+- **Subtarnsit** recompiled to match latest version of *Subtransit*
+
+---
+
+### **Gameplay Changes**
+- **Unbanned Penguins** in *Arcade* mode
+- **Unbanned Long Jump Module** in *Rockets* gamemode
+  - Players now **automatically spawn** with the Long Jump in *Rockets*
+- Replaced **double-barrel shotgun** sound
 
 # Steam Release (2025-present)
 ## Season 9, Patch II - 2.9.2 (2025)
+As part of the Steam Release in Summer 2025, the game underwent a large-scale patch update focusing on further QoL improvements in preparation for Season 10.
+**Half-Life: Cross Product Multiplayer** officially launches on Steam with Version 2.9.2, marking a significant milestone in the game's development. This update introduces full Steam integration, a brand new VGUI2 server browser, support for modern controller input through Steam Input, and extensive quality-of-life changes. It enhances accessibility and stability, streamlines the menu UI, and refines core gameplay systems such as shield regeneration and gamemode balancing.
+
+In addition to major under-the-hood improvements, the update brings visual and audio enhancements, new gamemodes, and revised map content in preparation for a broader audience. With legacy support retained and new systems layered on top, 2.9.2 lays the groundwork for a modernized yet faithful evolution of the original ZAMNHLMP experience under its new name.
+
+---
+
+### General Updates
+- Official title updated to **Half-Life: Cross Product Multiplayer**
+- Updated map and playermodel contents for the Steam release
+- Holiday logo removed from the main menu
+- Instruction Manual updated to reflect current mechanics and controls
+- Default brightness settings tweaked for improved visual fidelity
+- Default MOTD updated
+- Fixed Shield Regeneration sound logic causing network channel overflows
+- Shield Regeneration sounds are now predicted clientside
+- Viewmodel arms now match playermodel color
+- VGUI2 server browser added; VGUI1 remains for compatibility
+
+---
+
+### Map Changes
+
+#### Kasino
+- Replaced props for visual consistency
+- Switched from entity lighting to texture lights for better performance and fidelity
+
+#### 2Fort
+- Suit batteries added alongside medkits at team spawns
+- Ammunition added to both team bases
+- Rocket Launchers moved to resupply rooms
+- Increased team spawns to improve balance
+
+#### Capture the Flag Maps
+- CTF maps now compatible with all gamemodes
+- Removed `CTF_` prefix from:
+  - *Duff*, *Forsaken*, *Gauntlet*, *Omen*
+- Added support for:
+  - *Frenzy*, *Waypoint*
+- Fixed stuck spawn issue on *Datacore*
+- Adjusted spawns and item balance on *Crossfire*, *Kasino*, and *Doublecross*
+- MP5 Grenades added to Red Base on *Doublecross*
+
+#### Domination Maps
+- Added Domination support to:
+  - *Compound*, *Duff*, *Forsaken*, *Gauntlet*, *Omen*, *Disposal*, *Xendance*
+- Additional support added for Half-Life 25th Anniversary maps
+- Control Point repositioned in:
+  - *Ascension* (now in the Server Room)
+  - *Park* (moved to the base of the Watch Tower)
+
+#### Other
+- Deathmatch Classic maps now feature weapon and ammo spawns
+
+---
+
+### Gameplay
+
+#### New Gamemodes
+- **Team Instant Gib**
+- **Shotgun & Bow**
+- *Displacement* gamemode updated to behave as an instagib mode
+
+#### Gamemode Adjustments
+- All gamemodes now start players with full shields (except SWAT and Team SWAT)
+- All weapons are now unbanned in Instant Gib
+- Half-Life Deathmatch gamemode reverts to original Half-Life mechanics:
+  - Default weapon damage
+  - Movement speed
+  - No suit regen; zero armor on spawn
+
+#### Removed Gamemode
+- *Wild West* gamemode removed
+
+---
+
+### Options & Controls
+- Removed the MP5 fire rate toggle
+- Added "Drop Weapon" control bind
+- New custom crosshair options added to Multiplayer Advanced
+- Spawn system configuration options added in Custom Games
+- Added `hud_playerid` to toggle player name display on aim
+- Added configurable damage values for Opposing Force weapons
+- Updated default damage values for several weapons to improve balance
+
+---
+
+### Miscellaneous Fixes & Enhancements
+- Bullet hole decals now display correctly
+- Pipe wrench heavy swing animation fixed
+- Viewmodel visuals improved when jumping or landing
+
+---
+
+### Audio
+- New firing sound for Shock Rifle
+- New sounds for Shield Regeneration
+- Fixed a bug where shield regen sound would persist post-respawn
+
+---
+
+### Steam Integration
+- Full Steam Input support:
+  - Legacy SDL2 vibration removed
+  - DualShock 4 and DualSense light bar support added
+  - Xbox Elite compatibility likely supported
+
+---
+
+### User Interface
+- Capture the Flag HUD now shows:
+  - Flag status (home/lost/stolen)
+  - Flag carrier indicated with icon on scoreboard
+- Net graph moved to bottom of the screen
+- Opposing Force killicons resized to match standard HL1 icons
+- `togglehud` command replaces `hudon`/`hudoff`
+- New scoreboard font implemented
+- Credits now display in the console (Credits map removed)
+- Localization files updated
