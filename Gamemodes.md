@@ -120,7 +120,7 @@ Players have only the Rocket Launcher.
 - Gametype: `instagib`
 
 # Shotgun & Bow
-Players can only use the Shotgun and Crossbow which can be found around the map. They start off with a .357 Magnum to fend themselves.
+Players can only use the Shotgun and Crossbow which can be found around the map. They start off with a .357 Magnum to fend themselves with.
 - CFG name: `sgbow`
 - Gametype: `sgbow`
 
