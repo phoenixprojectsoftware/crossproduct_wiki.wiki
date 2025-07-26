@@ -87,7 +87,7 @@ A little tip - you can drag the Workshop content folder from your file explorer 
 Example usage:
 
 ```
-WorkshopMan --title "My Addon" --desc "Hello!" --folder "C:\Path\To\Folder" --preview "C:\Path\To\Folder\thumb.png" --visibility private
+WorkshopMan create --title "My Addon" --desc "Hello!" --folder "C:\Path\To\Folder" --preview "C:\Path\To\Folder\thumb.png" --visibility private
 ```
 
 After that, go to your [Workshop Content page,](https://steamcommunity.com/workshop/browse/?appid=3416640&browsesort=mostrecent&section=readytouseitems&actualsort=mostrecent&p=1), and your addon should appear!
