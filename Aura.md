@@ -1,11 +1,8 @@
-**Aura** is a codebase for Mutliplayer games on the *Half-Life* Engine, by The Phoenix Project Software. It is the successor to creaTive Deathmatch Player, and debuted in 2021 with the release of *Half-Life: Cross Product Multiplayer* version 2.4. The Phoenix Project Software continues to update this codebase yearly.
+**Aura** is a codebase for Mutliplayer games on the *Half-Life* Engine, created by **The Phoenix Project Software.** It is the successor to creaTive Deathmatch Player, and debuted in 2021 with the release of *Half-Life: Cross Product Multiplayer* version 2.4.
 
-It is a modification of *Adrenaline Gamer,* a *Half-Life* mod which released circa 2003 and was developed by Martin Webrant. Its clientside binary is a fork of OpenAG by YaLTeR.
+It is a heavily-modified [fork](https://en.wikipedia.org/wiki/Fork_(software_development)) of *Adrenaline Gamer,* a *Half-Life* mod which released circa 2000 and was developed by Martin Webrant. Aura's clientside binary is a fork of [OpenAG](https://github.com/yalter/openag) by YaLTeR.
 
 # Technologies
-## Item Cache System
-## Gametypes
-## Countdown
 ## Music Playback System
 Aura's Music system runs under two methods; gamemode music and map music. There are certain gamemodes which do and do not have their own soundtrack. The behaviour of the `target_cdaudio` entity changes depending on the gamemode.
 ```cpp
@@ -28,5 +25,8 @@ Aura's Music system runs under two methods; gamemode music and map music. There 
 			ClientPrint(&pClient->v, HUD_PRINTCONSOLE, "Map music unavailable in this gamemode\n");
 		}
 ```
-## Controller vibration
+## Steam Integration
+### Input
+Aura uses **Steam Input** for the integration of Controller Vibration and PlayStation Lightbar support.
+
 ## Viewmodel bob & viewpunch backported from Source 2013
