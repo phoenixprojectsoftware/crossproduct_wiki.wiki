@@ -2,11 +2,11 @@
 
 By using this system, developers and casual tinkers can create gamemodes alike without having to modify the actual C++ code of the game. In order to use special rules and mechanics that can't be defined by console commands, some gamemodes have their own **gametype,** which are defined within the code of the game and can't be changed by players.
 
-> [!TIP]
+> [!IMPORTANT]
 > Except for CTF, gamemode CFGs ending with a two are their Season 5 versions, which lack the **_Half-Life: Opposing Force_** content.
 
 > [!TIP]
-> The following gametypes are available for use: `arcade`, `arena`, `ctf`, `dom`, `ffa`, `hideandseek`, `instagib`, `lms` and `sgbow`
+> The following gametypes are available for use: `arcade`, `arena`, `ctf`, `dom`, `ffa`, `hideandseek`, `instagib`, `lms`, `sgbow` and `swat`
 
 # Arcade
 Players start with all weapons, max ammo and armour. When a player kills another, they immediately get a refill.
@@ -120,7 +120,7 @@ Players have only the Rocket Launcher.
 - Gametype: `instagib`
 
 # Shotgun & Bow
-Players can only use the Shotgun and Crossbow which can be found around the map. They start off with a .357 Magnum to fend themselves with.
+Players have only the Shotgun and Crossbow.
 - CFG name: `sgbow`
 - Gametype: `sgbow`
 
@@ -131,10 +131,10 @@ Players have only the Sniper Rifle.
 - Gametype: `instagib`
 
 # SWAT (Special Weapons And Tactics)
-Mimics the iconic competitive SWAT gamemode from *Halo.* The speed is lowered, armour is forced off and headshots deal more damage.
+Mimics the iconic competitive SWAT gamemode from the *Halo* series. The speed is lowered, armour is forced off and headshots deal more damage.
 - CFG name: `swat`
 - CFG name: `tswat` | Team SWAT
-- Gametype: `ffa`
+- Gametype: `swat`
 
 # Team Deathmatch
 Team-based deathmatch. The team with the most frags wins the game!
