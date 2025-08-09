@@ -1,6 +1,6 @@
-***Workshop Man*** is a **command-line-interface** (CLI) tool included in the **Aura SDK** by The Phoenix Project Software. It was created in 2025 as a quick and simple way of uploading Add-ons to the Steam Workshop for *Half-Life: Cross Product Multiplayer.*
+***Harbinger*** is a **command-line-interface** (CLI) tool included in the **Aura SDK** by The Phoenix Project Software. It was created in 2025 as a quick and simple way of uploading Add-ons to the Steam Workshop for *Half-Life: Cross Product Multiplayer.*
 
-# Using Workshop Man
+# Using Harbinger
 ## Preparing your files
 ### Preface
 Before getting started with creating Workshop add-ons, you should know the fundamentals of *Half-Life 1* modding concepts - how they work and how directories are set up.
@@ -49,25 +49,25 @@ To create your thumbnail you can use any graphic design software you want that c
 
 Once you have created your thumbnail, name it `thumb.png` and place it in your addon folder. There is one more step to do which is to convert it to a TGA.
 
-For your convenience we have created a tool called **PNG2TGA** which you can find in the Aura SDK. In a Terminal, use the following format:
+For your convenience we have created a tool called **Spectra** which you can find in the Aura SDK. In a Terminal, use the following format:
 
 ```
-png2tga input.png output.tga
+Spectra input.png output.tga
 ```
 
-You can copy your PNG to the PNG2TGA folder, and once the conversion is done, you can copy both files back to your addon folder.
+You can copy your PNG to the Spectra folder, and once the conversion is done, you can copy both files back to your addon folder.
 >[!IMPORTANT]
 > As well as the PNG, the TGA file MUST be called `thumb.tga`, or it will not appear in-game.
 
 ## Uploading to the Workshop
 Your big moment is finally here. Time to get your add-on out there.
 
-Open a Terminal/CMD in the WorkshopMan folder. Typing `WorkshopMan` into the terminal presents you with the options the tool provides.
+Open a Terminal/CMD in the Harbinger folder. Typing `Harbinger` into the terminal presents you with the options the tool provides.
 
 ```
 Steam Workshop Uploader for Aura
 Usage:
-  WorkshopMan [OPTION...] positional parameters
+  Harbinger [OPTION...] positional parameters
 
       --title arg       Workshop item title
       --desc arg        Workshop item description
@@ -87,7 +87,7 @@ A little tip - you can drag the Workshop content folder from your file explorer 
 Example usage:
 
 ```
-WorkshopMan create --title "My Addon" --desc "Hello!" --folder "C:\Path\To\Folder" --preview "C:\Path\To\Folder\thumb.png" --visibility private
+Harbinger create --title "My Addon" --desc "Hello!" --folder "C:\Path\To\Folder" --preview "C:\Path\To\Folder\thumb.png" --visibility private
 ```
 
 After that, go to your [Workshop Content page,](https://steamcommunity.com/workshop/browse/?appid=3416640&browsesort=mostrecent&section=readytouseitems&actualsort=mostrecent&p=1), and your addon should appear!
