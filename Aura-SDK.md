@@ -32,10 +32,10 @@ A collection of HD-res images used to create certain textures in *Cross Product 
 ## Tools
 The collection of custom-built tools by The Phoenix Project Software, which are expanded and updated over-time.
 
-### PNG2TGA
-***PNG2TGA*** is a command-line utility to convert PNG files to TGA format, preserving alpha channels. Useful for preparing thumbnails for Workshop add-ons, which is required.
+### Spectra
+***Spectra*** is a command-line utility to convert PNG files to TGA format, preserving alpha channels. Useful for preparing thumbnails for Workshop add-ons, which is required.
 
-### Workshop Man
-***Workshop Man*** is a **command-line-interface** (CLI) tool included in the **Aura SDK** by The Phoenix Project Software. It was created in 2025 as a quick and simple way of uploading Add-ons to the Steam Workshop for *Half-Life: Cross Product Multiplayer.*
+### Harbinger
+***Harbinger*** is a **command-line-interface** (CLI) tool included in the **Aura SDK** by The Phoenix Project Software. It was created in 2025 as a quick and simple way of uploading Add-ons to the Steam Workshop for *Half-Life: Cross Product Multiplayer.*
 
-See: https://github.com/phoenixprojectsoftware/crossproduct_wiki/wiki/Workshop-Man
+See: https://github.com/phoenixprojectsoftware/crossproduct_wiki/wiki/Harbinger
