@@ -2,23 +2,21 @@
 
 By using this system, developers and casual tinkers can create gamemodes alike without having to modify the actual C++ code of the game. In order to use special rules and mechanics that can't be defined by console commands, some gamemodes have their own **gametype,** which are defined within the code of the game and can't be changed by players.
 
-> [!IMPORTANT]
-> Except for CTF, gamemode CFGs ending with a two are their Season 5 versions, which lack the **_Half-Life: Opposing Force_** content.
-
 > [!TIP]
-> The following gametypes are available for use: `arcade`, `arena`, `ctf`, `dom`, `ffa`, `hideandseek`, `instagib`, `lms`, `sgbow` and `swat`
+> Gamemode configs that end with `S5` is their Season 5 versions, which lack any content added to the game after then (e.g. automatic suit regeneration and the *Half-Life: Opposing Force* weapons.)
 
 # Arcade
 Players start with all weapons, max ammo and armour. When a player kills another, they immediately get a refill.
 - CFG name: `arcade`
-- CFG name: `arcade2` | Season 5
+- CFG name: `arcadeS5` | Season 5
 - CFG name: `tarcade` | Team Arcade
+- CFG name: `tarcade4` | Four-Team Arcade
 - Gametype: `arcade`
 
 # Arena
-In Arena, all players in the server take turns in 1v1 matches against each other preceded by a 3 second countdown.
+All players in the server take turns in 1v1 matches against each other preceded by a 3 second countdown.
 - CFG name: `arena`
-- CFG name: `arena2` | Season 5
+- CFG name: `arenaS5` | Season 5
 - Gametype: `arena`
 
 # Barnacles
@@ -47,7 +45,7 @@ Hangout, talk and explore. All weapons are banned in this gamemode.
 # creaTive Deathmatch
 The original gamemode from 2019 and also the default. Players start with the MP5 and 75% health.
 - CFG name: `creative`
-- CFG name: `creative2` | Season 5
+- CFG name: `creativeS5` | Season 5
 - Gametype: `ffa`
 
 # Capture the Flag
@@ -73,7 +71,7 @@ Two teams must capture and hold as many Control Points as they can in the map.
 # Free-for-all
 Standard free-for-all with ZAMNHLMP settings.
 - CFG name: `ffa`
-- CFG name: `ffa2` | Season 5
+- CFG name: `ffaS5` | Season 5
 - Gametype: `ffa`
 
 # Halo
@@ -89,7 +87,7 @@ You don't need me to tell you what this is about.
 > This is an experimental gamemode & gametype and has not been fully implemented yet.
 
 # Half-Life Deathmatch
-HLDM as you know it. Player speed is decreased and suit regeneration is turned off.
+HLDM as you know it. Reverts nearly all settings to their *Half-Life Deathmatch* counterparts. Player speed has also been decreased and automatic suit regeneration is turned off.
 - CFG name: `hldm`
 - Gametype: `ffa`
 
@@ -109,11 +107,6 @@ Players have only one bullet in their handgun and only one chance to get a kill.
 - CFG name: `oitc`
 - Gametype: `instagib`
 
-# Penguin Wars
-Players have only the penguins - they're not as friendly as they look.
-- CFG name: `penguins`
-- Gametype: `arcade`
-
 # Rockets
 Players have only the Rocket Launcher.
 - CFG name: `rockets`
@@ -131,7 +124,7 @@ Players have only the Sniper Rifle.
 - Gametype: `instagib`
 
 # SWAT (Special Weapons And Tactics)
-Mimics the iconic competitive SWAT gamemode from the *Halo* series. The speed is lowered, armour is forced off and headshots deal more damage.
+Mimics the iconic competitive SWAT gamemode from the *Halo* series. Player speed has been decreased, armour is forced off and headshots deal more damage.
 - CFG name: `swat`
 - CFG name: `tswat` | Team SWAT
 - Gametype: `swat`
@@ -139,5 +132,6 @@ Mimics the iconic competitive SWAT gamemode from the *Halo* series. The speed is
 # Team Deathmatch
 Team-based deathmatch. The team with the most frags wins the game!
 - CFG name: `tdm`
-- CFG name: `tdm2` | Season 5
+- CFG name: `tdmS5` | Season 5
+- CFG name: `tdm4` | Four-Team Deathmatch
 - Gametype: `tdm`
