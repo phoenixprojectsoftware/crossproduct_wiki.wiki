@@ -1,0 +1,4 @@
+>[!IMPORTANT]
+> This article is a **stub** and will be expanded upon in the future.
+
+***Helix*** is a tool included in the Aura SDK by The Phoenix Project Software. Based on *Half-Life Asset Manager,* and released in 2025, it is used for viewing and inspecting models within the game and tweaking parameters such as animations, bones, attachments, skins, textures, sounds, and more. Before its release in 2025, it was used internally during the development of *Half-Life: Cross Product Multiplayer* and *Halo: GoldSource* to make minor tweaks to weapon viewmodels without decompiling them.
