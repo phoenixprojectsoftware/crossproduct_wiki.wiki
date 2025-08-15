@@ -1,3 +1,6 @@
+>[!IMPORTANT]
+> This article is a **stub.** It will be expanded upon in the future.
+
 *Half-Life: Cross Product Multiplayer* has featured dozens of maps throughout its development history. It has featured maps created by The Phoenix Project Software, Valve, Gearbox, and curated selections from the community. Since 2020, certain maps have come and gone. 
 
 # Crossfire
