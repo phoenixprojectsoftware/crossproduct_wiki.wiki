@@ -1,3 +1,6 @@
+>[!IMPORTANT]
+> This article is a **stub.** It will be expanded upon in the future.
+
 **Aura** is a codebase for Mutliplayer games on the *Half-Life* Engine, created by **The Phoenix Project Software.** It is the successor to creaTive Deathmatch Player, and debuted in 2021 with the release of *Half-Life: Cross Product Multiplayer* version 2.4.
 
 It is a heavily-modified [fork](https://en.wikipedia.org/wiki/Fork_(software_development)) of *Adrenaline Gamer,* a *Half-Life* mod which released circa 2000 and was developed by Martin Webrant. Aura's clientside binary is a fork of [OpenAG](https://github.com/yalter/openag) by YaLTeR.
