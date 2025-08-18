@@ -13,11 +13,13 @@ Players start with all weapons, max ammo and armour. When a player kills another
 - CFG name: `tarcade4` | Four-Team Arcade
 - Gametype: `arcade`
 
+<!--
 # Arena
 All players in the server take turns in 1v1 matches against each other preceded by a 3 second countdown.
 - CFG name: `arena`
 - CFG name: `arenaS5` | Season 5
 - Gametype: `arena`
+-->
 
 # Barnacles
 Players have only the Barnacle Grapple weapon.
@@ -31,21 +33,16 @@ Players have only "booby-trap" weapons: satchels, displacers, grenades, and trip
 - CFG name: `boobies`
 - Gametype: `arcade`
 
+<!--
 # Crowbar Arena
 Arena, but players have only the Crowbar.
 - CFG name: `cbar`
-- CFG name: `tcbar` | Team Crowbar Arena
 - Gametype: `arena`
+-->
 
 # Chill
 Hangout, talk and explore. All weapons are banned in this gamemode.
 - CFG name: `chill`
-- Gametype: `ffa`
-
-# creaTive Deathmatch
-The original gamemode from 2019 and also the default. Players start with the MP5 and 75% health.
-- CFG name: `creative`
-- CFG name: `creativeS5` | Season 5
 - Gametype: `ffa`
 
 # Capture the Flag
@@ -74,17 +71,25 @@ Standard free-for-all with ZAMNHLMP settings.
 - CFG name: `ffaS5` | Season 5
 - Gametype: `ffa`
 
+# GOAT
+Players only have the 9mmAR + Sniper Rifle **combo** and begin with 1 health point until they get a kill. Play wisely.
+- CFG name: `goat`
+- CFG name: `tgoat` | Team GOAT
+- Gametype: `arcade`
+
 # Halo
 Mimics the gameplay of *Halo* with decreased gravity. Players start with the 9mm Handgun and MP5 Submachine Gun. The damage on the handgun is massively increased to mimic the overpowered magnum in *Halo.*
 - CFG name: `halo`
 - Gametype: `ffa`
 
+<!--
 # Hide & Seek
 You don't need me to tell you what this is about.
 - CFG name: `has`
 - Gametype: `hideandseek`
 > [!WARNING]
 > This is an experimental gamemode & gametype and has not been fully implemented yet.
+-->
 
 # Half-Life Deathmatch
 HLDM as you know it. Reverts nearly all settings to their *Half-Life Deathmatch* counterparts. Player speed has also been decreased and automatic suit regeneration is turned off.
@@ -97,10 +102,12 @@ One shot, instant kill. Be careful!
 - CFG name: `tinstagib` | Team Instant Gib
 - Gametype: `instagib`
 
+<!--
 # Last Man Standing & Last Team Standing
 Plays similarly to Arena; except all players go against each other at once. Once you're dead, you can't respawn! The last player/team alive is the winner. Each round is preceded by a 5 second countdown.
 - CFG name: `lms` & `lts`
 - Gametype: `lms`
+-->
 
 # One In the Chamber
 Players have only one bullet in their handgun and only one chance to get a kill. Once shot, they have only the Crowbar until they die and respawn.
