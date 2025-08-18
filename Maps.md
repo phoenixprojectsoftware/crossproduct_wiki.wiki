@@ -4,8 +4,9 @@
 *Half-Life: Cross Product Multiplayer* has featured dozens of maps throughout its development history. It has featured maps created by The Phoenix Project Software, Valve, Gearbox, and curated selections from the community. Since 2020, certain maps have come and gone. 
 
 # Crossfire
-**Crossfire** is a map in ZAMNHLMP created originally by Dario Casali at Valve Software in 1999, and has been adapted and updated by The Phoenix Project Software since 2020. It is ideal for all types of matches and is set in Black Mesa, New Mexico. 
-![204271~1](https://github.com/user-attachments/assets/a40828b6-072c-4d0c-b01a-1f42611f6f83)
+**Crossfire** is a map in ZAMNHLMP created originally by Dario Casali at Valve Software in 1999, and has been adapted and updated by The Phoenix Project Software since 2020. It is ideal for all types of matches and is set in Black Mesa, New Mexico.
+
+![Crossfire](https://github.com/user-attachments/assets/db5b3da8-5946-4390-a512-29d162035106)
 
 ## Layout 
 **Crossfire** comprises of three main sections - the courtyard, helipads, and bunker. 
@@ -16,11 +17,9 @@ The helipads serve as an open flat ground fighting area. There are two high poin
 ### Bunker
 The bunker is a closed quarters enclosed area at the far end of the map and is considered the "objective." In it, is a center console whereafter three minutes reveals a button which when activated, gives all players in the map 60 seconds to get to the bunker before it seals up and an airstrike hits the map, killing all players outside of it. 
 
-## Variants
-There are, in ZAMNHLMP, three variants of this map:
-- **Crossfire Day,** which has the afternoon time of day, similar to the original
-- **Corssfire,** which is the same as the standard version but with the airstrike completely removed
-- **Snowfire,** which is set during a winter evening and all tarmac, gravel, and dirt is replaced with snow
+## Map overview
+
+<img width="1800" height="918" alt="crossfire overview" src="https://github.com/user-attachments/assets/45cc3258-1621-4e5d-a4c9-122df19dbc36" />
 
 ## Additions by The Phoenix Project Software 
 ### Time of day
