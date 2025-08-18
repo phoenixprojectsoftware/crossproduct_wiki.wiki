@@ -4,7 +4,7 @@ Throughout its history, *Cross Product Multiplayer* has used two codebases. In 2
 
 # creaTive Deathmatch Player (2019-2021)
 ## 1.1 (2020)
-**1.1** was released just one day after the launch of the game (then known as *"Shooter Tourneys"*), on April 16, 2020. This update server as a hotfix and a minor quality-of-life (QoL) update. It focused on resolving early compatibility issues and enhancing script functionality..
+**1.1** was released just one day after the launch of the game (then known as *"Shooter Tourneys"*), on April 16, 2020. This update serves as a hotfix and a minor quality-of-life (QoL) update. It focused on resolving early compatibility issues and enhancing script functionality.
 ### Fixes
 - Fixed incorrect creaTive Deathmatch Player version identifier.
 - Fixed custom fonts not rendering correctly on the main menu.
@@ -41,7 +41,7 @@ Version **2.0** marked the beginning of a new chapter for the game, coinciding w
 - Updated the **main menu** with new **colours** and a **background** image to reflect the rebranding.
 
 ## Season 2 - 2.1 (2021)
-Version **2.1, **also known as **Season 2,** was a minor update focused on improving the game’s presentation. Though light on content, it marked a continued evolution of the game's branding and audiovisual identity. It was released in March 2021 (exact date unknown).
+Version **2.1,** also known as **Season 2,** was a minor update focused on improving the game’s presentation. Though light on content, it marked a continued evolution of the game's branding and audio-visual identity. It was released on February 23, 2021.
 
 ### **Changes**
 - Updated the **main menu music** to a new track, replacing the default theme.
@@ -77,7 +77,7 @@ Version **2.5**, also known as **Season 5**, and released on June 9, 2021, intro
 - Added a **Credits** viewer accessible from the main menu.
 - Added new options under:
   - **Game tab** in *Custom Games*
-  - **Multiplayer > Advanced** settings
+  - **Multiplayer** > *Advanced settings*
 
 ### **Changes**
 - Rebranded controls menu from "**Shooter Tourneys Controls**" to "**ZAMNHLMP Controls**".
@@ -137,7 +137,7 @@ Released on June 15, 2021, this patch focused on adding new maps, improving mult
 - Removed **FOV setting** from Multiplayer Advanced.
 - Added a **tau-proof kill trigger** on Crossfire to prevent players from avoiding the nuke event.
 - Restored the original **Crowbar** sound.
-- Fixed missing files on the **Blimpboom** map.
+- Fixed missing files for the **Blimpboom** map.
 
 ---
 
@@ -211,7 +211,7 @@ Released on September 19, 2022, **Season 7: Black Ops (2.7)** added a variety of
 - Added **Infinite Ammo** command (`sv_aura_infinite_ammo`).
 - Added ambience for **Bounce_Day**.
 - Added voting options in the Command Menu.
-- Added missing **ALLSTAR** map (by Xendance).
+- Added missing **ALLSTAR** map (Xendance).
 - Added a music playback system.
 
 ---
@@ -232,7 +232,7 @@ Released on September 19, 2022, **Season 7: Black Ops (2.7)** added a variety of
 - Fixed performance issues on **Kasino2**.
 - Fixed missing skyboxes on **CTF_Outland** and **CTF_Gauntlet**.
 - Fixed missing sound file on **Doublecross**.
-- Revamped lighting on **Subtransit** (now night-time setting).
+- Revamped lighting on **Subtransit** (now set at night-time).
 - Updated outdated Discord RPC images.
 - Fixed robo model naming issue in TDM.
 - **Penguin Wars** frag limit set to 7.
@@ -310,12 +310,12 @@ Season 8 arrived on December 22, 2023 as a significant content update tied close
 - Command Menu additions:
   - Demo recording toggle (start/stop automatically)
   - `hud_jumpspeed` and `hud_speedometer`
-- Added **Multiplayer tab** in Settings menu (now moved to far left).
+- **Multiplayer tab** in Settings has been moved to the far left.
 - Added new **flag textures** and team-based **playermodel textures**.
 - Added **ambience updates** to maps:
   - Subtransit (sound adjustments)
   - City (lighting improvements)
-- Added new **lighting to Base** map.
+- Added new lighting to the **Base** map.
 - Added **experimental content** (not recommended for recreational use yet):
   - **Hide & Seek** gametype
   - **Lowered crosshair**
@@ -399,7 +399,7 @@ A compatibility update released the day after the official *Half-Life* patch on 
   - Name tags over players
   - Shield low/depleted sound effects
   - New Displacer vent-slide and blue tunnel ammo area in Crossfire
-  - Auto gamemode option: `sv_aura_gamemode_auto`
+  - Auto gamemode option: `sv_aura_gamemode_auto`. If on, detects if the current map supports CTF or DOM and auto-switches to those gamemodes.
   - *Adrian* and *Santa* (by Valve’s Steve Theodore) playermodels
   - Airstrike music in Crossfire
   - Adaptive music: `cl_music_enabled`
@@ -411,7 +411,7 @@ A compatibility update released the day after the official *Half-Life* patch on 
   - Viewmodel lag improved
   - Crowbar idle animations restored
   - Primary shotgun player animation added
-  - Support for banning Opposing Force ammo entities
+  - Commands for banning Opposing Force ammo entities
   - AI nodes added to Crossfire
 
 - **New supported gamemodes on existing maps:**
@@ -448,11 +448,10 @@ A compatibility update released the day after the official *Half-Life* patch on 
 - Accurate menu “panel closed” sound
 - Enhanced spawn sound effect
 - HUD kill icons now scale with resolution
-- Fixed shotguns not being banned properly
+- Fixed shotgun ban command (`sv_aura_ban_shotgun`) not working properly
 - Fixed Mall crash bug
 - Fixed weapon reload bugs (e.g. M249)
-- Nametag bugs fixed
-- Cleaned up invalid maps and mapcycle defaults
+- Cleaned up invalid maps in the default mapcycle files
 
 #### **Half-Life 25th Anniversary Hotfixes**
 - .357 damage: 40 → 50
@@ -466,7 +465,7 @@ A compatibility update released the day after the official *Half-Life* patch on 
 - Removed:
   - `cl_viewmodel_fov` command
   - Viewpunch toggles for: MP5, Hivehand, Displacer, Shock Rifle, M249, Gauss
-  - CTF_Crossfire map (support dropped)
+  - CTF_Crossfire map (regular Crossfire now supports CTF)
   - Outdated Boot_Camp CTF file
   - Snark_Pit2 map
   - `cl_hud_lag_enabled` (now tied to `cl_viewmodel_lag_enabled`)
@@ -482,13 +481,13 @@ This update wouldn't have been possible without contributions from:
 - …and various members of the **TWHL Discord**
 
 ## Season 9, Patch I - 2.9.1 (2024)
-A festive patch bringing holiday-themed content, balance tweaks, polish, and several quality-of-life improvements—alongside improvements to maps and mechanics related to the new shield system. Released December 13, 2024.
+A festive patch bringing holiday-themed content, balance tweaks, polish, and several quality-of-life improvements, alongside improvements to maps and mechanics related to the new shield system. Released December 13, 2024.
 
 ---
 
 ### **Additions**
 - `hud_watermark` setting now available in **Advanced Options**
-- **Low ammo warning system**: count flashes red & alert sound plays when ammo is low
+- **Low ammo warning system**: ammo count flashes red & alert sound plays when ammo is low
 - **New shield recharge damage sound**
 - **Snow** texture material type added (prefix `N` in `materials.txt`)
 - **Skyboxes added** from:
@@ -514,10 +513,9 @@ A festive patch bringing holiday-themed content, balance tweaks, polish, and sev
 - Fixed **broken link** in Instruction Manual
 - **Penguin viewmodel** now uses HEV arms
 - Fixed **penguin deploy angle** (faces away from player now)
-- Fixed **CTF flag stolen** lines being cut off
-- Fixed **out-of-bounds access** in *City*
-- Improved **out-of-bounds protection** in *Crossfire*
-- Updated *Corssfire* & *Crossfire_Day* to match latest *Crossfire* version
+- Fixed **CTF announcer** lines being cut off
+- Improved **out-of-bounds protection** in *Crossfire* and *City*
+- Updated *Corssfire* & *Crossfire_Day* to match *Crossfire's* latest version
 - Overhauled **lighting** on *Snark_Pit*
 - Fixed **incorrect textures** in *Crossfire*
 - **Subtarnsit** recompiled to match latest version of *Subtransit*
@@ -550,6 +548,15 @@ In addition to major under-the-hood improvements, the update brings visual and a
 - Shield Regeneration sounds are now predicted clientside
 - Viewmodel arms now match playermodel color
 - VGUI2 server browser added; VGUI1 remains for compatibility
+- Fixed a bug where the game would try to precache "`shield_charge.wav`," despite the sound not existing
+- Fixed a bug where player-deaths would create increased network traffic
+- Fixed a bug where the "welcome-cam" would cause network channel overflows
+- Fixed a bug where the shield would regenerate in the "welcome-cam"
+- **Shield Regeneration** option removed from Custom Game settings, it's now set per gamemode automatically.
+	- Exceptions to this rule are the Season 5 gamemodes, HLDM and SWAT
+- New **team-based playermodels** for Capture the Flag, Domination, etc
+- **Rebalanced majority of the weapons in the game**
+- Added a new **killsound**
 
 ---
 
@@ -560,28 +567,22 @@ In addition to major under-the-hood improvements, the update brings visual and a
 - Switched from entity lighting to texture lights for better performance and fidelity
 
 #### 2Fort
-- Suit batteries added alongside medkits at team spawns
-- Ammunition added to both team bases
-- Rocket Launchers moved to resupply rooms
-- Increased team spawns to improve balance
+- **Ammunition and weapons** added throughout the map
+- Added more spawn points around the map for **non-CTF gamemodes**, alongside **CTF team spawns** at the opposite side of both bases
 
 #### Capture the Flag Maps
 - CTF maps now compatible with all gamemodes
 - Removed `CTF_` prefix from:
-  - *Duff*, *Forsaken*, *Gauntlet*, *Omen*
-- Added support for:
-  - *Frenzy*, *Waypoint*
-- Fixed stuck spawn issue on *Datacore*
-- Adjusted spawns and item balance on *Crossfire*, *Kasino*, and *Doublecross*
-- MP5 Grenades added to Red Base on *Doublecross*
+	- *Duff*, *Forsaken*, *Gauntlet*, *Omen*
+- Added support for *Frenzy*
+- Fixed an issue where a Red Team spawn on **Datacore** was placed inside the stairs, causing players to get stuck
+- Spaced out team spawns on **Crossfire** and **Kasino**
+- Moved the Blue Flag on **Crossfire** to the **corner building** next to the building where the flag originally was
 
 #### Domination Maps
-- Added Domination support to:
-  - *Compound*, *Duff*, *Forsaken*, *Gauntlet*, *Omen*, *Disposal*, *Xendance*
-- Additional support added for Half-Life 25th Anniversary maps
-- Control Point repositioned in:
-  - *Ascension* (now in the Server Room)
-  - *Park* (moved to the base of the Watch Tower)
+- Added support for:
+	- **Compound**, **Duff**, **Forsaken**, **Gauntlet**, **Omen**, **Disposal**, **Radiated** & **Rocket_Frenzy**
+- Relocated the Control Point on **Ascension** from the top of the stairs to the Server Room for better flow
 
 #### Other
 - Deathmatch Classic maps now feature weapon and ammo spawns
@@ -592,19 +593,25 @@ In addition to major under-the-hood improvements, the update brings visual and a
 
 #### New Gamemodes
 - **Team Instant Gib**
-- **Shotgun & Bow**
-- *Displacement* gamemode updated to behave as an instagib mode
+- **Shotgun & Bow**, only the shotgun and precision weapons are allowed
+- **Four-Team Arcade**
+- **Four-Team Deathmatch**
+- **GOAT**, only the *9mmAR + Sniper Rifle combo* is allowed
 
 #### Gamemode Adjustments
+- *Displacement* gametype updated to behave as an instagib mode
 - All gamemodes now start players with full shields (except SWAT and Team SWAT)
 - All weapons are now unbanned in Instant Gib
 - Half-Life Deathmatch gamemode reverts to original Half-Life mechanics:
   - Default weapon damage
   - Movement speed
   - No suit regen; zero armor on spawn
-
-#### Removed Gamemode
-- *Wild West* gamemode removed
+- **Wild West,** **Penguin Wars,** and **creaTive Deathmatch** gamemodes removed
+- The suit-flatline sound no longer plays in **SWAT**
+- To improve balancing, Uranium-based weapons (e.g. Tau Cannon & Displacer) have been banned from CTF
+- Capturing a control point in **Domination** now adds to the team's score every second
+- You no longer score points for killing enemies in **Capture the Flag** and **Domination**
+- Unrecognised gamemodes now appear as "Unknown" instead of "Half-Life"
 
 ---
 
@@ -616,6 +623,8 @@ In addition to major under-the-hood improvements, the update brings visual and a
 - Added `hud_playerid` to toggle player name display on aim
 - Added configurable damage values for Opposing Force weapons
 - Updated default damage values for several weapons to improve balance
+- Fixed the wall rechargers ban command (`sv_aura_ban_recharg`) not working
+- Removed **Location callout** control
 
 ---
 
@@ -623,6 +632,8 @@ In addition to major under-the-hood improvements, the update brings visual and a
 - Bullet hole decals now display correctly
 - Pipe wrench heavy swing animation fixed
 - Viewmodel visuals improved when jumping or landing
+- Fixed a bug where you could reload the **M249** and the **9mm Handgun** if it had full ammo
+- HEV wall-chargers & batteries no longer work if Shield Regeneration is on
 
 ---
 
@@ -638,6 +649,8 @@ In addition to major under-the-hood improvements, the update brings visual and a
   - Legacy SDL2 vibration removed
   - DualShock 4 and DualSense light bar support added
   - Xbox Elite compatibility likely supported
+- Added **Steam Workshop** support
+    > Create maps, gamemodes, models, sounds, and much more with the Steam Workshop. Aura SDK available now as a Tool on Steam.
 
 ---
 
@@ -646,8 +659,12 @@ In addition to major under-the-hood improvements, the update brings visual and a
   - Flag status (home/lost/stolen)
   - Flag carrier indicated with icon on scoreboard
 - Net graph moved to bottom of the screen
-- Opposing Force killicons resized to match standard HL1 icons
-- `togglehud` command replaces `hudon`/`hudoff`
+- The **kill-feed** ("death notice") no longer uses sprites, it is now fully text-based
+- Added **togglehud** command to quickly show/hide the HUD
+	- Replaces the old **hudon/hudoff** commands
 - New scoreboard font implemented
+- Fixed an incorrect 'Close' button assignment in the Command and Spectator menus
+- The menu ambience now plays again when you disconnect from a server
 - Credits now display in the console (Credits map removed)
+- Weapon HUD sprite (`hud_weapon`) removed from **Multiplayer Advanced** - now switched on automatically when viewmodel is disabled in the command menu
 - Localization files updated
