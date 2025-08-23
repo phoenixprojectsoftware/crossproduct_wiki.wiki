@@ -1,3 +1,5 @@
+![alt](https://github.com/user-attachments/assets/314f6bbe-c500-4f3a-af65-461d1aca7535)
+
 >[!IMPORTANT]
 > This article is a **stub** and will be expanded upon in the future.
 
