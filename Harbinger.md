@@ -1,3 +1,5 @@
+![alt](https://github.com/user-attachments/assets/1cb8cd0c-7050-40e9-bb37-a4e1d070d984)
+
 ***Harbinger*** is a **command-line-interface** (CLI) tool included in the **Aura SDK** by The Phoenix Project Software. It was created in 2025 as a quick and simple way of uploading Add-ons to the Steam Workshop for *Half-Life: Cross Product Multiplayer.*
 
 # Using Harbinger
