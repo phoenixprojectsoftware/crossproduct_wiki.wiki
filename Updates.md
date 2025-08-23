@@ -277,7 +277,7 @@ A small follow-up patch released on October 13, 2022 and focused on file cleanup
 ## Season 8: Black Mesa Inbound - 2.8 (2023)
 > _Working title during development: **Season 8: Legends of New Roma** (used until October 2023)_
 
-Season 8 arrived on December 22, 2023 as a significant content update tied closely with the **Half-Life 25th Anniversary**, introducing new maps, gamemodes, VGUI overhauls, playermodels, and quality-of-life features, along with major fixes and polish across existing content.
+Season 8 arrived on December 22, 2023 as a significant content update tied closely with the **Half-Life 25th Anniversary**, introducing new maps, gamemodes, VGUI overhauls, playermodels, and quality-of-life features, along with major fixes and polish across existing content. **Its signature colour was blue.**
 
 ---
 
@@ -372,7 +372,7 @@ A compatibility update released the day after the official *Half-Life* patch on 
 - Fixed the **in-game watermark** and **timer** appearing too small after the recent *Half-Life* update.
 
 ## Season 9: White Sands - 2.9 (2024)
-**Season 9: White Sands (2.9),** named as a nod to *Mac OS Snow Leopard,* focused heavily on polish, performance, and quality-of-life improvements. While packed with features, its core intent was to refine and stabilise the game following previous major content updates. It was released on November 15, 2024.
+**Season 9: White Sands (2.9),** named as a nod to *Mac OS Snow Leopard,* focused heavily on polish, performance, and quality-of-life improvements. While packed with features, its core intent was to refine and stabilise the game following previous major content updates. It was released on November 15, 2024. **Its signature colours were yellow & white.**
 
 ---
 
