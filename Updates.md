@@ -668,3 +668,21 @@ In addition to major under-the-hood improvements, the update brings visual and a
 - Credits now display in the console (Credits map removed)
 - Weapon HUD sprite (`hud_weapon`) removed from **Multiplayer Advanced** - now switched on automatically when viewmodel is disabled in the command menu
 - Localization files updated
+
+## Season 9, Patch III - 2.9.3 (2025)
+The day following the Steam Release, on August 23, 2025, The Phoenix Project Software released a "day-two patch" to fix some issues in the game reported by players. 
+---
+### General Updates
+- Fixed an issue where the server would crash on Linux
+- Fixed an issue where Crossfire & Subtransit would crash the game under a heavy amount of players
+- Added some missing team members to the in-game credits document
+- Fixed an issue where the low ammo indicator would sometimes trigger, even if the player's weapon was at full capacity
+---
+### Map changes
+- Added an extra light to one of the hallways in Subtransit
+---
+### Gameplay
+- Reduced the Glock damage in the Halo gamemode
+---
+### User Interface
+- Made the in-game HUD typeface easier to read with improved kerning
