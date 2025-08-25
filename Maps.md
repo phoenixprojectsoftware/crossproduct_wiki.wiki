@@ -19,7 +19,7 @@ The bunker is a closed quarters enclosed area at the far end of the map and is c
 
 ## Map overview
 
-<img width="1800" height="918" alt="crossfire overview" src="https://github.com/user-attachments/assets/45cc3258-1621-4e5d-a4c9-122df19dbc36" />
+![alt](https://github.com/user-attachments/assets/45cc3258-1621-4e5d-a4c9-122df19dbc36)
 
 ## Additions by The Phoenix Project Software 
 ### Time of day
