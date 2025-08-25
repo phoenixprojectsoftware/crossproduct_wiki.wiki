@@ -671,6 +671,7 @@ In addition to major under-the-hood improvements, the update brings visual and a
 
 ## Season 9, Patch III - 2.9.3 (2025)
 The day following the Steam Release, on August 23, 2025, The Phoenix Project Software released a "day-two patch" to fix some issues in the game reported by players. 
+
 ---
 ### General Updates
 - Fixed an issue where the server would crash on Linux
