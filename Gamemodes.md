@@ -8,7 +8,7 @@ To play on one of these gamemodes, simply type its CFG name into the **Gamemode*
 > Gamemode configs that end with `S5` is their Season 5 versions, which lack any content added to the game after then (e.g. automatic suit regeneration and the *Half-Life: Opposing Force* weapons.)
 
 # Arcade
-Players start with all weapons, max ammo and armour. When a player kills another, they immediately get a refill.
+Players start with all weapons and max ammunition. When a player kills another, they immediately get a refill. A good mode to get a feel for the weapons.
 - CFG name: `arcade`
 - CFG name: `arcadeS5` | Season 5
 - CFG name: `tarcade` | Team Arcade
@@ -31,7 +31,7 @@ Players have only the Barnacle Grapple weapon.
 - Gametype: `arcade`
 
 # Boobies
-Players have only "booby-trap" weapons: satchels, displacers, grenades, and tripmines.
+Players have only the "booby-trap" weapons: satchels, displacers, grenades, and tripmines.
 - CFG name: `boobies`
 - Gametype: `arcade`
 
@@ -43,7 +43,7 @@ Arena, but players have only the Crowbar.
 -->
 
 # Chill
-Hangout, talk and explore. All weapons are banned in this gamemode.
+Hangout, talk and explore. No harm can come to you or others.
 - CFG name: `chill`
 - Gametype: `ffa`
 
@@ -51,6 +51,7 @@ Hangout, talk and explore. All weapons are banned in this gamemode.
 Capture the enemy teams flag and bring it back to your base!
 - CFG name: `ctf`
 - CFG name: `ctf2` | Round-based CTF, everyone starts over at spawn after a successful capture
+- CFG name: `ctfS5` | Season 5
 - Gametype: `ctf`
 > [!NOTE]
 > It is recommended to use the `ctf` mapcycle for this gamemode.
@@ -61,8 +62,9 @@ Players have only the Displacer Cannon.
 - Gametype: `instagib`
 
 # Domination
-Two teams must capture and hold as many Control Points as they can in the map.
+Two teams must capture and hold as many Control Points as they can on the map.
 - CFG name: `dom`
+- CFG name: `domS5` | Season 5
 - Gametype: `dom`
 > [!NOTE]
 > It is recommended to use the `dom` mapcycle for this gamemode.
@@ -133,7 +135,7 @@ Players have only the Sniper Rifle.
 - Gametype: `instagib`
 
 # SWAT (Special Weapons And Tactics)
-Mimics the iconic competitive SWAT gamemode from the *Halo* series. Player speed has been decreased, armour is forced off and headshots deal more damage.
+Mimics the iconic competitive SWAT gamemode from the *Halo* series. Player speed has been decreased, armour is forced off and headshots deal more damage. Only precision weapons can be used.
 - CFG name: `swat`
 - CFG name: `tswat` | Team SWAT
 - Gametype: `swat`
