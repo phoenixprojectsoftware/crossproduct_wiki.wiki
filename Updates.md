@@ -1,3 +1,8 @@
+> [!WARNING]  
+> **THIS WIKI IS OUT OF DATE!** The new wiki for updates is located at: https://developer.valvesoftware.com/wiki/Half-Life:_Cross_Product/Updates
+
+***
+
 Since its release, *Half-Life: Cross Product Multiplayer* has been updated and expanded numerous times. As of 2025 the game has received 13 major updates, each bringing new maps, player models, and enhancements. In August 2021, when 2.6 released, it marked the start of the **Season Scheme** release model which The Phoenix Project Software now uses to develop updates for the game. 
 
 Throughout its history, *Cross Product Multiplayer* has used two codebases. In 2019-2020, the game used the *creaTive Deathmatch Player,* a fork of Adrenaline Gamer by Martin Webrant. In 2021, The Phoenix Project Software switched the game over to the *Aura* codebase, which is still in use to this day. 
