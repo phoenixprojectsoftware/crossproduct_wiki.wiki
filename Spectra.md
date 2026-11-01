@@ -1,3 +1,8 @@
+>[!WARNING]
+>**THIS WIKI IS OUT OF DATE!** The new wiki for Spectra is located at: https://developer.valvesoftware.com/wiki/Spectra
+
+***
+
 >[!IMPORTANT]
 > This article is a **stub** and will be expanded upon in the future.
 
