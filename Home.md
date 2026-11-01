@@ -1,3 +1,8 @@
+# This wiki is out of date.
+The new wiki is located at: https://developer.valvesoftware.com/wiki/Half-Life:_Cross_Product
+
+***
+
 ***Half-Life: Cross Product*** is an upcoming first-person shooter game developed and published by The Phoenix Project Software for Windows and Linux on the GoldSrc engine. Set in an alternate-history sci-fi universe, it builds on the foundations of *Half-Life* with a rich dystopian world, experimental game mechanics, and a narrative, with all elements inspired by other games and films such as Quake, The Terminator, and Halo.
 
 *Cross Product* is both a narrative-driven singleplayer experience and a multiplayer online arena shooter. In 2020, The Phoenix Project Software opened *Half-Life: Cross Product Multiplayer* (then known as *Shooter Tourneys*) to Early Access on Mod DB, and in 2021, it introduced the **Aura** framework alongside an SDK where modders and players alike can create new maps, gamemodes, and content, supported with Steam integration. In June 2025, it was announced that *Half-Life: Cross Product Multiplayer* would be arriving on Steam later that year and a "singleplayer campaign demo would be coming soon."
