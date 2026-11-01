@@ -1,3 +1,8 @@
+>[!WARNING]
+>**THIS WIKI IS OUT OF DATE!** The new wiki for Aura and the Aura SDK is located at: https://developer.valvesoftware.com/wiki/Aura
+
+***
+
 >[!IMPORTANT]
 > This article is a **stub.** It will be expanded upon in the future.
 
