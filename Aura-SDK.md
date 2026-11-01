@@ -1,3 +1,8 @@
+>[!WARNING]
+>**THIS WIKI IS OUT OF DATE!** The new wiki for Aura and the Aura SDK is located at: https://developer.valvesoftware.com/wiki/Aura
+
+***
+
 The **Aura SDK** is a comprehensive set of tools, source files, and resources developed by The Phoenix Project Software to enable the creation of custom content for **Aura,** the enhanced multiplayer framework built atop the GoldSrc engine.
 
 Originally released alongside Aura 1.0 in 2021, the Aura SDK has served as the foundation for modding, mapping, and extending *Half-Life: Cross Product Multiplayer.* In Summer 2025, it was also made available on Steam as part of the *Cross Product Multiplayer* Steam Release Update. However, the full source code for Aura itself is only available in the GitHub repositories - [Aura-SE](https://github.com/phoenixprojectsoftware/aura-se) & [Aura-CL](https://github.com/phoenixprojectsoftware/aura-cl).
