@@ -1,5 +1,5 @@
-# This wiki is out of date.
-The new wiki for **gamemodes** is located at: https://developer.valvesoftware.com/wiki/Half-Life:_Cross_Product/Gamemodes
+> [!WARNING]  
+> **THIS WIKI IS OUT OF DATE!** The new wiki for gamemodes is located at: https://developer.valvesoftware.com/wiki/Half-Life:_Cross_Product/Gamemodes
 
 ***
 
