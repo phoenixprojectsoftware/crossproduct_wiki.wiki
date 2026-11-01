@@ -1,3 +1,8 @@
+>[!WARNING]
+>**THIS WIKI IS OUT OF DATE!** The new wiki for Helix is located at: https://developer.valvesoftware.com/wiki/Helix
+
+***
+
 ![alt](https://github.com/user-attachments/assets/314f6bbe-c500-4f3a-af65-461d1aca7535)
 
 >[!IMPORTANT]
