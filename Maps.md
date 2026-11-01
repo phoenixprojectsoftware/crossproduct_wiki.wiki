@@ -1,3 +1,8 @@
+> [!WARNING]  
+> **THIS WIKI IS OUT OF DATE!** The new wiki is located at: https://developer.valvesoftware.com/wiki/Half-Life:_Cross_Product
+
+***
+
 >[!IMPORTANT]
 > This article is a **stub.** It will be expanded upon in the future.
 
