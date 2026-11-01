@@ -1,3 +1,8 @@
+>[!WARNING]
+>**THIS WIKI IS OUT OF DATE!** The new wiki for Sapien is located at: https://developer.valvesoftware.com/wiki/Sapien
+
+***
+
 >[!IMPORTANT]
 > This article is a **stub** and will be expanded upon in the future.
 
